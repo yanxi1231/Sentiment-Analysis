@@ -1,4 +1,5 @@
-# AI-based Web Application development and deployment
+# AI-based Web Application development and deployment -- Sentiment Analysis
+
 
 1. Created an AI based sentiment analysis application using Watson NLP embedded libraries.
 
